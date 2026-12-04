@@ -1,0 +1,13 @@
+# Only curated memory is tracked: the knowledge base, pending handoffs, and trackers.
+*
+!.gitignore
+!knowledge/
+!knowledge/**
+!handoffs/
+!handoffs/**
+!DEFECTS.md
+!TODO.md
+!token-audit/
+!token-audit/**
+!claude-development-audit/
+!claude-development-audit/**
